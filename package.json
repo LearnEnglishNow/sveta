@@ -2,7 +2,7 @@
   "name": "sveta-singer",
   "version": "0.1.0",
   "engines": {
-    "node": "10.19.0"
+    "node": "26.x"
   },
   "private": true,
   "dependencies": {
